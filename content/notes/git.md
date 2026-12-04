@@ -4,7 +4,7 @@ draft: false
 title: 🔀 Git
 description: List of Git related stuff I need to remember.
 # TODO: Automate date update when you modify
-date: 2025-10-12
+date: 2026-12-04
 ---
 
 A quick note to myself: a list of useful (or easily forgettable) Git commands.
@@ -21,6 +21,16 @@ A quick note to myself: a list of useful (or easily forgettable) Git commands.
    - actors to bypass required pull requests" and specifying the admins
 3. Rename a local branch [[Ref](https://www.digitalocean.com/community/cheatsheets/how-to-use-git-a-reference-guide)]
    - `git branch -m current-branch-name new-branch-name`
+4. Check out a PR from a fork on an open-source repo [[Ref](https://stackoverflow.com/questions/62432498/how-do-i-checkout-a-pr-from-a-fork)]
+   - Fetch it from the main repo using the PR ref. For PR `123`, fetch `pull/123/head`:
+     ```bash
+     git fetch origin pull/123/head:my_new_branch
+     git checkout my_new_branch
+     ```
+   - Or, easier, with the [GitHub CLI](https://github.com/cli/cli):
+     ```bash
+     gh pr checkout 123
+     ```
 
 ### General
 
