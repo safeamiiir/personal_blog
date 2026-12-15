@@ -33,7 +33,7 @@ A quick note to myself: a list of useful (or easily forgettable) Git commands.
      ```
 
      {% details %}
-     {% summary %}⚠️ `gh` asks for a default repo when there are multiple remotes{% /summary %}
+     {% summary %}⚠️ This is in case you have several remotes{% /summary %}
 
      If the repo has more than one GitHub remote (e.g. `origin` plus a contributor's fork), `gh` can't tell which repo PR `123` belongs to and fails with _"No default remote repository has been set"_.
 
@@ -47,8 +47,6 @@ A quick note to myself: a list of useful (or easily forgettable) Git commands.
        gh repo set-default --view   # show the current default
        gh repo set-default --unset  # clear it
        ```
-
-     Note: `gh pr checkout` doesn't add remotes itself. An extra remote named after a fork owner usually comes from VS Code's GitHub Pull Requests extension or a manual `git remote add`.
      {% /details %}
 
 ### General
