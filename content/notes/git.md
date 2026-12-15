@@ -4,7 +4,7 @@ draft: false
 title: 🔀 Git
 description: List of Git related stuff I need to remember.
 # TODO: Automate date update when you modify
-date: 2026-12-04
+date: 2026-12-15
 ---
 
 A quick note to myself: a list of useful (or easily forgettable) Git commands.
@@ -31,6 +31,23 @@ A quick note to myself: a list of useful (or easily forgettable) Git commands.
      ```bash
      gh pr checkout 123
      ```
+
+     {% details %}
+     {% summary %}⚠️ This is in case you have several remotes{% /summary %}
+
+     If the repo has more than one GitHub remote (e.g. `origin` plus a contributor's fork), `gh` can't tell which repo PR `123` belongs to and fails with _"No default remote repository has been set"_.
+
+     - Pass the repo on each command with `--repo` (or `-R`):
+       ```bash
+       gh pr checkout 123 --repo OWNER/REPO
+       ```
+     - Or set a default once for this clone (stored in the local git config only):
+       ```bash
+       gh repo set-default OWNER/REPO
+       gh repo set-default --view   # show the current default
+       gh repo set-default --unset  # clear it
+       ```
+     {% /details %}
 
 ### General
 
